@@ -10,6 +10,29 @@
 import Cocoa
 import ArgumentParser
 
+/// Thread-safe container for passing a value out of a `@Sendable` completion handler.
+private final class LockedBox<Value>: @unchecked Sendable {
+    private let lock = NSLock()
+    private var _value: Value
+
+    init(_ value: Value) {
+        _value = value
+    }
+
+    var value: Value {
+        get {
+            lock.lock()
+            defer { lock.unlock() }
+            return _value
+        }
+        set {
+            lock.lock()
+            defer { lock.unlock() }
+            _value = newValue
+        }
+    }
+}
+
 private struct Controller {
     private static let kAppIdentifier = "com.ridiculousfish.HexFiend"
     
@@ -37,17 +60,17 @@ private struct Controller {
         if #available(macOS 10.15, *) {
             let config = NSWorkspace.OpenConfiguration()
             config.arguments = args
-            var openError: Error?
+            let openErrorBox = LockedBox<Error?>(nil)
             let semaphore = DispatchSemaphore(value: 0)
             NSWorkspace.shared.openApplication(at: url, configuration: config) { _, error in
-                openError = error
+                openErrorBox.value = error
                 semaphore.signal()
             }
             let result = semaphore.wait(timeout: .now() + .seconds(15))
             if result == .timedOut {
                 throw HexfError("Launch app timeout")
             }
-            if let openError {
+            if let openError = openErrorBox.value {
                 throw HexfError("Launch error: \(openError)")
             }
         } else {
