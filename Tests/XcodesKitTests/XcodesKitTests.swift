@@ -1099,6 +1099,25 @@ final class XcodesKitTests: XCTestCase {
         XCTAssertTrue(log.value.contains("Switch with `--architecture arm64`"))
     }
 
+    func test_PrintAvailableXcodes_WithSameVersionFromMultipleDownloads_PrintsOnce() async throws {
+        let log = LockedBox("")
+        XcodesCLIKit.Current.logging.log = { log.append($0 + "\n") }
+        Current.shell.xcodeSelectPrintPath = { (status: 0, out: "", err: "") }
+        let xcodes = ["xcode_3.2.3_and_ios_sdk_4.0.1.dmg", "xcode_3.2.3_and_ios_sdk_4.0.2.dmg"].map {
+            Xcode(
+                version: Version("3.2.3+10M2262")!,
+                url: URL(string: "https://apple.com/\($0)")!,
+                filename: $0,
+                releaseDate: nil
+            )
+        }
+
+        try await xcodeInstaller.printAvailableXcodes(xcodes, installed: [])
+
+        let versionLines = log.value.split(separator: "\n").filter { $0.hasPrefix("3.2.3") }
+        XCTAssertEqual(versionLines, ["3.2.3 (10M2262)"])
+    }
+
     func test_PrintAvailableXcodes_WithArchitectureFilter_DoesNotPrintOptions() async throws {
         let log = LockedBox("")
         XcodesCLIKit.Current.logging.log = { log.append($0 + "\n") }

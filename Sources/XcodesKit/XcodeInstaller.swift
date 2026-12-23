@@ -509,7 +509,7 @@ public final class XcodeInstaller: Sendable {
             ? [ArchitectureFilter].defaultForMachine(machineHardwareName: machineArchitecture)
             : architectures
 
-        XcodeListPresentationService()
+        let rows = XcodeListPresentationService()
             .availableRows(
                 availableXcodes: xcodes,
                 installedXcodes: installedXcodes,
@@ -517,6 +517,12 @@ public final class XcodeInstaller: Sendable {
                 dataSource: dataSource,
                 architectures: effectiveArchitectures
             )
+
+        // Some releases ship as multiple downloads with the same version and build
+        // (e.g. Xcode 3.2.3 bundled with iOS SDK 4.0.1 and 4.0.2), which would otherwise print identical rows.
+        var printedDescriptions = Set<String>()
+        rows
+            .filter { printedDescriptions.insert($0.versionDescription).inserted }
             .forEach { row in
                 var output = row.versionDescription
                 if row.isInstalled {
