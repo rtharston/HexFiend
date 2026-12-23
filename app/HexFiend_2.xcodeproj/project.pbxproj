@@ -106,10 +106,10 @@
 		A58CA20D2B3C0D0700EDD4DA /* HFPrivilegedHelperConnection.m in Sources */ = {isa = PBXBuildFile; fileRef = D04D8FCB102396FC0013A2A1 /* HFPrivilegedHelperConnection.m */; };
 		A58CA20E2B3C0D6800EDD4DA /* FortunateSon.defs in Sources */ = {isa = PBXBuildFile; fileRef = D047E33F1022CFA800EF307B /* FortunateSon.defs */; };
 		A591313A21E3079400685B51 /* DataInspector.m in Sources */ = {isa = PBXBuildFile; fileRef = A591313921E3079400685B51 /* DataInspector.m */; };
-		A591313D21E3090300685B51 /* DataInspectorPlusMinusButtonCell.m in Sources */ = {isa = PBXBuildFile; fileRef = A591313C21E3090300685B51 /* DataInspectorPlusMinusButtonCell.m */; };
-		A591314021E3098800685B51 /* DataInspectorScrollView.m in Sources */ = {isa = PBXBuildFile; fileRef = A591313F21E3098800685B51 /* DataInspectorScrollView.m */; };
+		A591313D21E3090300685B51 /* DataInspectorPlusMinusButtonCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = A591313C21E3090300685B51 /* DataInspectorPlusMinusButtonCell.swift */; };
+		A591314021E3098800685B51 /* DataInspectorScrollView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A591313F21E3098800685B51 /* DataInspectorScrollView.swift */; };
 		A594F04F24959F6400DCACD3 /* BinaryTemplatePopover.xib in Resources */ = {isa = PBXBuildFile; fileRef = A594F04D24959F6400DCACD3 /* BinaryTemplatePopover.xib */; };
-		A594F0522495A82400DCACD3 /* HFClickableTextField.m in Sources */ = {isa = PBXBuildFile; fileRef = A594F0512495A82300DCACD3 /* HFClickableTextField.m */; };
+		A594F0522495A82400DCACD3 /* HFClickableTextField.swift in Sources */ = {isa = PBXBuildFile; fileRef = A594F0512495A82300DCACD3 /* HFClickableTextField.swift */; };
 		A594F0552495E52200DCACD3 /* HFRepresenterBinaryTextView.m in Sources */ = {isa = PBXBuildFile; fileRef = A594F0532495E52200DCACD3 /* HFRepresenterBinaryTextView.m */; };
 		A594F0562495E52200DCACD3 /* HFRepresenterBinaryTextView.m in Sources */ = {isa = PBXBuildFile; fileRef = A594F0532495E52200DCACD3 /* HFRepresenterBinaryTextView.m */; };
 		A594F0572495E52200DCACD3 /* HFRepresenterBinaryTextView.h in Headers */ = {isa = PBXBuildFile; fileRef = A594F0542495E52200DCACD3 /* HFRepresenterBinaryTextView.h */; };
@@ -338,7 +338,7 @@
 		D0B422A20FF845F800DF27E5 /* HFTextView.m in Sources */ = {isa = PBXBuildFile; fileRef = D0B422A00FF845F800DF27E5 /* HFTextView.m */; };
 		D0B47FEF1272427B0095120E /* DiffComputationBanner.xib in Resources */ = {isa = PBXBuildFile; fileRef = D0B47FED1272427B0095120E /* DiffComputationBanner.xib */; };
 		D0B7E3750D5C5B3A007874ED /* HFByteArray_FindReplace.m in Sources */ = {isa = PBXBuildFile; fileRef = D0B7E3380D5C50EA007874ED /* HFByteArray_FindReplace.m */; };
-		D0CBB240128F78C200989C15 /* StretchableProgressIndicator.m in Sources */ = {isa = PBXBuildFile; fileRef = D0CBB23F128F78C200989C15 /* StretchableProgressIndicator.m */; };
+		D0CBB240128F78C200989C15 /* StretchableProgressIndicator.swift in Sources */ = {isa = PBXBuildFile; fileRef = D0CBB23F128F78C200989C15 /* StretchableProgressIndicator.swift */; };
 		D0CBB32A128F906000989C15 /* DiffTextViewContainer.m in Sources */ = {isa = PBXBuildFile; fileRef = D0CBB329128F906000989C15 /* DiffTextViewContainer.m */; };
 		D0CD51F60DA2B928006E8D1B /* AppDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = D0CD51F50DA2B928006E8D1B /* AppDelegate.m */; };
 		D0CDB7540CE735590084926B /* HFRepresenterStringEncodingTextView.h in Headers */ = {isa = PBXBuildFile; fileRef = D0CDB7520CE735590084926B /* HFRepresenterStringEncodingTextView.h */; settings = {ATTRIBUTES = (); }; };
@@ -517,13 +517,10 @@
 		A58CA2092B3C035E00EDD4DA /* HFPrivilegedHelper.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = HFPrivilegedHelper.h; path = sources/HFPrivilegedHelper.h; sourceTree = "<group>"; };
 		A591313821E3079400685B51 /* DataInspector.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = DataInspector.h; path = app/sources/DataInspector.h; sourceTree = "<group>"; };
 		A591313921E3079400685B51 /* DataInspector.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = DataInspector.m; path = app/sources/DataInspector.m; sourceTree = "<group>"; };
-		A591313B21E3090300685B51 /* DataInspectorPlusMinusButtonCell.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = DataInspectorPlusMinusButtonCell.h; path = app/sources/DataInspectorPlusMinusButtonCell.h; sourceTree = "<group>"; };
-		A591313C21E3090300685B51 /* DataInspectorPlusMinusButtonCell.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = DataInspectorPlusMinusButtonCell.m; path = app/sources/DataInspectorPlusMinusButtonCell.m; sourceTree = "<group>"; };
-		A591313E21E3098800685B51 /* DataInspectorScrollView.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = DataInspectorScrollView.h; path = app/sources/DataInspectorScrollView.h; sourceTree = "<group>"; };
-		A591313F21E3098800685B51 /* DataInspectorScrollView.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = DataInspectorScrollView.m; path = app/sources/DataInspectorScrollView.m; sourceTree = "<group>"; };
+		A591313C21E3090300685B51 /* DataInspectorPlusMinusButtonCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = DataInspectorPlusMinusButtonCell.swift; path = app/sources/DataInspectorPlusMinusButtonCell.swift; sourceTree = "<group>"; };
+		A591313F21E3098800685B51 /* DataInspectorScrollView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = DataInspectorScrollView.swift; path = app/sources/DataInspectorScrollView.swift; sourceTree = "<group>"; };
 		A594F04E24959F6400DCACD3 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.xib; name = Base; path = app/resources/Base.lproj/BinaryTemplatePopover.xib; sourceTree = "<group>"; };
-		A594F0502495A82300DCACD3 /* HFClickableTextField.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = HFClickableTextField.h; path = app/sources/HFClickableTextField.h; sourceTree = "<group>"; };
-		A594F0512495A82300DCACD3 /* HFClickableTextField.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = HFClickableTextField.m; path = app/sources/HFClickableTextField.m; sourceTree = "<group>"; };
+		A594F0512495A82300DCACD3 /* HFClickableTextField.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = HFClickableTextField.swift; path = app/sources/HFClickableTextField.swift; sourceTree = "<group>"; };
 		A594F0532495E52200DCACD3 /* HFRepresenterBinaryTextView.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; name = HFRepresenterBinaryTextView.m; path = sources/HFRepresenterBinaryTextView.m; sourceTree = "<group>"; };
 		A594F0542495E52200DCACD3 /* HFRepresenterBinaryTextView.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = HFRepresenterBinaryTextView.h; path = sources/HFRepresenterBinaryTextView.h; sourceTree = "<group>"; };
 		A594F0592495E61700DCACD3 /* HFBinaryTextRepresenter.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = HFBinaryTextRepresenter.h; path = sources/HFBinaryTextRepresenter.h; sourceTree = "<group>"; };
@@ -705,8 +702,7 @@
 		D0B4229F0FF845F800DF27E5 /* HFTextView.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = HFTextView.h; path = sources/HFTextView.h; sourceTree = "<group>"; };
 		D0B422A00FF845F800DF27E5 /* HFTextView.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; name = HFTextView.m; path = sources/HFTextView.m; sourceTree = "<group>"; };
 		D0B7E3380D5C50EA007874ED /* HFByteArray_FindReplace.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; name = HFByteArray_FindReplace.m; path = sources/HFByteArray_FindReplace.m; sourceTree = "<group>"; };
-		D0CBB23E128F78C200989C15 /* StretchableProgressIndicator.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = StretchableProgressIndicator.h; path = app/sources/StretchableProgressIndicator.h; sourceTree = "<group>"; };
-		D0CBB23F128F78C200989C15 /* StretchableProgressIndicator.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; name = StretchableProgressIndicator.m; path = app/sources/StretchableProgressIndicator.m; sourceTree = "<group>"; };
+		D0CBB23F128F78C200989C15 /* StretchableProgressIndicator.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = StretchableProgressIndicator.swift; path = app/sources/StretchableProgressIndicator.swift; sourceTree = "<group>"; };
 		D0CBB328128F906000989C15 /* DiffTextViewContainer.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = DiffTextViewContainer.h; path = app/sources/DiffTextViewContainer.h; sourceTree = "<group>"; };
 		D0CBB329128F906000989C15 /* DiffTextViewContainer.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; name = DiffTextViewContainer.m; path = app/sources/DiffTextViewContainer.m; sourceTree = "<group>"; };
 		D0CD51F40DA2B928006E8D1B /* AppDelegate.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = AppDelegate.h; path = app/sources/AppDelegate.h; sourceTree = "<group>"; };
@@ -946,8 +942,7 @@
 				D01772F40D751DB1002E03DE /* HFDocumentOperationView.m */,
 				D01773900D7A2F32002E03DE /* HFResizingView.h */,
 				D01773910D7A2F32002E03DE /* HFResizingView.m */,
-				D0CBB23E128F78C200989C15 /* StretchableProgressIndicator.h */,
-				D0CBB23F128F78C200989C15 /* StretchableProgressIndicator.m */,
+				D0CBB23F128F78C200989C15 /* StretchableProgressIndicator.swift */,
 				A572614821D8A51B00970A0E /* HFPrompt.h */,
 				A572614921D8A51B00970A0E /* HFPrompt.m */,
 				A5589AC72206CFCC000293A4 /* HFExtendedAttributes.h */,
@@ -1008,10 +1003,8 @@
 				D03CFA890FC78BCD00EE79E4 /* DataInspectorRepresenter.m */,
 				A591313821E3079400685B51 /* DataInspector.h */,
 				A591313921E3079400685B51 /* DataInspector.m */,
-				A591313B21E3090300685B51 /* DataInspectorPlusMinusButtonCell.h */,
-				A591313C21E3090300685B51 /* DataInspectorPlusMinusButtonCell.m */,
-				A591313E21E3098800685B51 /* DataInspectorScrollView.h */,
-				A591313F21E3098800685B51 /* DataInspectorScrollView.m */,
+				A591313C21E3090300685B51 /* DataInspectorPlusMinusButtonCell.swift */,
+				A591313F21E3098800685B51 /* DataInspectorScrollView.swift */,
 			);
 			name = "Data Inspector";
 			sourceTree = "<group>";
@@ -1027,8 +1020,7 @@
 				A59BC5912001FB9A0066860F /* HFTclTemplateController.m */,
 				A59BC59520020B480066860F /* HFBinaryTemplateController.h */,
 				A59BC59620020B480066860F /* HFBinaryTemplateController.m */,
-				A594F0502495A82300DCACD3 /* HFClickableTextField.h */,
-				A594F0512495A82300DCACD3 /* HFClickableTextField.m */,
+				A594F0512495A82300DCACD3 /* HFClickableTextField.swift */,
 				A59BC59A2002113F0066860F /* HFTemplateNode.h */,
 				A59BC59B2002113F0066860F /* HFTemplateNode.m */,
 				A5628AAA21D8561C00911ABB /* Tcl_ParseArgsObjv.h */,
@@ -1931,9 +1923,9 @@
 				8D11072D0486CEB800E47090 /* main.m in Sources */,
 				D01E7C160CDC58AA00943F9E /* BaseDataDocument.m in Sources */,
 				A5327E5D28570EF300530557 /* HFDirectoryWatcher.m in Sources */,
-				A594F0522495A82400DCACD3 /* HFClickableTextField.m in Sources */,
+				A594F0522495A82400DCACD3 /* HFClickableTextField.swift in Sources */,
 				A5BAB4152AD7CB3200623A9F /* Encodings.swift in Sources */,
-				A591313D21E3090300685B51 /* DataInspectorPlusMinusButtonCell.m in Sources */,
+				A591313D21E3090300685B51 /* DataInspectorPlusMinusButtonCell.swift in Sources */,
 				A59BC5712001AB8C0066860F /* HFBinaryTemplateRepresenter.m in Sources */,
 				D00122E30D48A8D400540B10 /* HFFindReplaceBackgroundView.m in Sources */,
 				A58CA20D2B3C0D0700EDD4DA /* HFPrivilegedHelperConnection.m in Sources */,
@@ -1953,9 +1945,9 @@
 				D074B0D5115B2075002D5FA8 /* DiffDocumentWindow.m in Sources */,
 				D084E763115DAEAC004DC181 /* DiffOverlayView.m in Sources */,
 				D0AFA786123C2BDF00CFC513 /* MyDocumentController.m in Sources */,
-				D0CBB240128F78C200989C15 /* StretchableProgressIndicator.m in Sources */,
+				D0CBB240128F78C200989C15 /* StretchableProgressIndicator.swift in Sources */,
 				A5327E592856EB7500530557 /* LEB128Type.m in Sources */,
-				A591314021E3098800685B51 /* DataInspectorScrollView.m in Sources */,
+				A591314021E3098800685B51 /* DataInspectorScrollView.swift in Sources */,
 				A5589AC92206CFCC000293A4 /* HFExtendedAttributes.m in Sources */,
 				D0CBB32A128F906000989C15 /* DiffTextViewContainer.m in Sources */,
 				A5589ACF2206D3C8000293A4 /* HFOpenAccessoryViewController.m in Sources */,
